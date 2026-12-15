@@ -84,7 +84,6 @@ def create_input(owner: str, integration_id: str, role_name: str) -> dict:
         **duration_input(),
         "payload": {
             "entity": {
-                "provisioningOption": "app",
                 "integrationId": integration_id,
                 "sourceType": "aws service role",
                 "name": role_name,
